@@ -19,4 +19,12 @@ Hopefully, it'll be cleaned up soon. This respository is really a collection of 
 
 ##Other than this page, where else can I keep track of Zauberer?
 
-[The Official Forum Discussion Thread!](https://www.doomworld.com/vb/freedoom/72519-zauberer/
+[The Official Forum Discussion Thread!](https://www.doomworld.com/vb/freedoom/72519-zauberer/)
+
+##What does this project need badly?
+* Textures 
+* Flats 
+* Sprites
+* Sounds 
+* Maps 
+* Patches 

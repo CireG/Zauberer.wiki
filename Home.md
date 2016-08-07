@@ -21,7 +21,7 @@ Hopefully, it'll be cleaned up soon. This respository is really a collection of 
 
 [The Official Forum Discussion Thread!](https://www.doomworld.com/vb/freedoom/72519-zauberer/)
 
-##What does this project need badly?
+##What does this project badly need?
 * Textures 
 * Flats 
 * Sprites

@@ -15,7 +15,7 @@ Fork this respository, add whatever assets you wish to submit (preferably, in a 
 
 ##This place is a mess!
 
-Hopefully, it'll be cleaned up soon. This respository is really a collection of assets. The maintainer CireG, will look at the any useful assets and compile a WAD seperately. 
+Hopefully, it'll be cleaned up soon. This respository is really a collection of assets. The maintainer, CireG, will look at any useful assets and compile a WAD seperately. 
 
 ##Other than this page, where else can I keep track of Zauberer?
 
